@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-ollama"
+version = "0.1.0"
+description = "CLI agent inspired by OpenClaw that uses a local Ollama model and asks for confirmation before each command."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Northzedam" }
+]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+openclaw-ollama = "openclaw_ollama.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
